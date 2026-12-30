@@ -25,16 +25,16 @@ Ph.D. in Pharmaceutical Sciences with a strong interest in Bioinformatics, AI fo
   <tr>
     <td align="center" width="180">
       <a href="https://github.com/biogavin-superagent">
-        <img src="https://github.com/biogavin-superagent.png" width="48" alt="biogavin-superagent" />
+        <img src="https://github.com/biogavin-superagent.png" width="80" alt="biogavin-superagent" />
         <br />
-        <b>@biogavin-superagent</b>
+        <sub><b>@biogavin-superagent</b></sub>
       </a>
     </td>
     <td align="center" width="180">
       <a href="https://github.com/nullvoid42">
-        <img src="https://github.com/nullvoid42.png" width="48" alt="nullvoid42" />
+        <img src="https://github.com/nullvoid42.png" width="80" alt="nullvoid42" />
         <br />
-        <b>@nullvoid42</b>
+        <sub><b>@nullvoid42</b></sub>
       </a>
     </td>
   </tr>
