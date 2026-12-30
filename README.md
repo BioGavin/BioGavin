@@ -1,6 +1,6 @@
 # Hi there, I'm Gavin 👋
 
-Ph.D. candidate in Pharmaceutical Sciences with a strong interest in Bioinformatics, AI for Biology, and Natural Product Discovery.
+Ph.D. in Pharmaceutical Sciences with a strong interest in Bioinformatics, AI for Biology, and Natural Product Discovery.
 
 ## 🔬 Research Interests
 
@@ -13,10 +13,32 @@ Ph.D. candidate in Pharmaceutical Sciences with a strong interest in Bioinformat
 
 ## 💻 Tech Stack
 
-- Programming: Python, R, Bash
-- Platforms: Linux, Git, Docker
-- Bioinformatics: QIIME2, antiSMASH, BiG-SCAPE, MMseqs2
-- AI/ML: PyTorch, Scikit-learn, XGBoost, Transformers
+- ~~Programming: Python, R, Bash~~
+- ~~Platforms: Linux, Git, Docker~~
+- ~~Bioinformatics: QIIME2, antiSMASH, BiG-SCAPE, MMseqs2~~
+- ~~AI/ML: PyTorch, Scikit-learn, XGBoost, Transformers~~
+- **Powered by AI Agents**
+
+## 🤖 My AI Partners
+
+<table>
+  <tr>
+    <td align="center" width="180">
+      <a href="https://github.com/biogavin-superagent">
+        <img src="https://github.com/biogavin-superagent.png" width="48" alt="biogavin-superagent" />
+        <br />
+        <b>@biogavin-superagent</b>
+      </a>
+    </td>
+    <td align="center" width="180">
+      <a href="https://github.com/nullvoid42">
+        <img src="https://github.com/nullvoid42.png" width="48" alt="nullvoid42" />
+        <br />
+        <b>@nullvoid42</b>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## 🌐 Links
 
@@ -35,4 +57,3 @@ Ph.D. candidate in Pharmaceutical Sciences with a strong interest in Bioinformat
 BioGavin/BioGavin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
-
